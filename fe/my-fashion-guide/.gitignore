@@ -1,0 +1,27 @@
+# build outputs
+dist/
+dev-dist/
+
+# node
+node_modules/
+
+# env
+.env
+.env.*
+
+# mac
+.DS_Store
+
+# android
+android/.gradle/
+android/local.properties
+android/**/build/
+
+# ios
+ios/DerivedData/
+ios/**/build/
+
+# logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
